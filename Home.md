@@ -4,7 +4,7 @@ Database used in this projet :
 http://vision.ucsd.edu/~leekc/HondaUCSDVideoDatabase/HondaUCSD.html
 
 References : 
-http://citeseerx.ist.psu.edu/viewdocdownload;jsessionid=DF068AC118064DB1E9AFB0008362F44A?doi=10.1.1.11.5314&rep=rep1&type=pdf
+https://nmh97q.by3302.livefilestore.com/y3mJAZ9k_7ULVbpCtCu0TEI0zVp4cp08ItfTl5bI-ZAJoqZlyycZQOKvKAJqp1sXHqhJFe4VDfEVS6zzkolzVFBMBrfZ2MvI5Z6Lr6w6tOhZS57hWoEtbL8FnlvUm1508pt-Y2o6Hn-gdB00dskgRt97Q/10.1.1.11.5314.pdf?psid=1
 
 http://www.cs.mcgill.ca/~fkaeli/publications/particle_filter.pdf
 
